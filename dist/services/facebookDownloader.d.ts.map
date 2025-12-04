@@ -1,0 +1,1 @@
+{"version":3,"file":"facebookDownloader.d.ts","sourceRoot":"","sources":["../../src/services/facebookDownloader.ts"],"names":[],"mappings":"AAYA,qBAAa,kBAAkB;IACvB,QAAQ,CACZ,GAAG,EAAE,MAAM,EACX,UAAU,EAAE,MAAM,EAClB,OAAO,GAAE,KAAK,GAAG,QAAQ,GAAG,MAAe,GAC1C,OAAO,CAAC,MAAM,CAAC;YAiCJ,WAAW;YAyCX,aAAa;IA8B3B,OAAO,CAAC,cAAc;YAkBR,YAAY;CA4C3B;AAED,eAAO,MAAM,kBAAkB,oBAA2B,CAAC"}
